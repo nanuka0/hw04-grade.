@@ -1,9 +1,9 @@
  ## Test Results
 | Score | Expected Grade | Actual Result |
 |-------|----------------|---------------|
-| 0     | X              | X             |
-| 50    | X              | X             |
-| 51    | F              | F             |
+| 0     | F              | F             |
+| 50    | F              | F             |
+| 51    | E              | E             |
 | 61    | D              | D             |
 | 71    | C              | C             | 
 | 81    | B              | B             |
@@ -15,6 +15,6 @@
 91 A Passed ფრიადი;
 81 B Passed ძალიან კარგი;
 61 D Passed დამაკმაყოფილებელი;
-51 F Passed ძლივს ჩაბარებული;
-50 X Not Passed ჩაჭრილი;
-0 X Not Passed ჩაჭრილი;
+51 E Passed ძლივს ჩაბარებული;
+50 F Not Passed ჩაჭრილი;
+0 F Not Passed ჩაჭრილი;
